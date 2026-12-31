@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/astromote/.github/HEAD/profile/astromote.png" width="112" height="112" alt="Astromote"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/astromote/.github/HEAD/profile/astromote-logo.png" width="112" height="112" alt="Astromote"></p>
 
 # Astromote
 
